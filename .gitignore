@@ -1,0 +1,17 @@
+# Real staff data. Never commit these. Only the invented data in examples/ belongs here.
+/user_list.pdf
+/data/
+/output/
+/*.xlsx
+/*.xlsm
+self-test*.txt
+
+# Built files
+/release/
+*.exe
+*.zip
+__pycache__/
+*.pyc
+.venv/
+*.tmp
+~$*

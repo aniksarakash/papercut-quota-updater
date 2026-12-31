@@ -1,0 +1,10 @@
+juno.castellan	380.00	Y
+otto.ferreira	380.00	Y
+otto.sandoval	140.00	Y
+elif.brightwater	780.00	Y
+juno.underhill	2140.00	Y
+milo.quill	1690.00	Y
+yusuf.oakes	740.00	Y
+fenna.hollis	1950.00	Y
+wren.yarrow	2190.00	Y
+wren.larkspur	640.00	Y

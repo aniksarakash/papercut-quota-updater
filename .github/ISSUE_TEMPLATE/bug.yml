@@ -1,0 +1,24 @@
+name: Something does not work
+description: Report a problem with the program or the guides
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Do not attach real quota files, user lists or reports.** Repeat the problem with `python tools/demo.py` or the template, or use invented names."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we repeat it?
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Windows, Python and PaperCut versions
+      placeholder: Windows 11, Python 3.14, PaperCut MF 24

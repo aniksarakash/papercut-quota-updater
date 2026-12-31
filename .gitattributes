@@ -1,0 +1,9 @@
+* text=auto
+*.bat text eol=crlf
+# The history holds a SHA-256 of each upload file, so these must keep their exact bytes.
+examples/output/*.txt -text
+*.pdf binary
+*.xlsx binary
+*.png binary
+*.gif binary
+*.ico binary

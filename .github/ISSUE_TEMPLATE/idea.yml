@@ -1,0 +1,17 @@
+name: Idea
+description: Suggest an improvement
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "Please look at [the roadmap](https://github.com/aniksarakash/papercut-quota-updater/blob/main/ROADMAP.md) first."
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do, and what stops you today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?

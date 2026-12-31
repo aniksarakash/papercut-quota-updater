@@ -1,0 +1,9 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(filevers=(1, 8, 0, 0), prodvers=(1, 8, 0, 0)),
+  kids=[StringFileInfo([StringTable("040904B0", [
+          StringStruct("FileDescription", "Monthly print quota updater for PaperCut"),
+          StringStruct("ProductName", "PaperCut Quota Updater"),
+          StringStruct("FileVersion", "1.8.0"), StringStruct("ProductVersion", "1.8.0"),
+          StringStruct("OriginalFilename", "PaperCut Quota Updater.exe")])]),
+        VarFileInfo([VarStruct("Translation", [1033, 1200])])]
+)
